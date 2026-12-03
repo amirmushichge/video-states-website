@@ -8,6 +8,8 @@ Created by [Amir Mušić](https://github.com/amirmushichge) as part of a paid LT
 
 The page has four controls: **Scene, Lighting, Clothing and Cast**. Each plays a prepared forward clip, holds its destination and returns through a paired reverse clip. Generation happens during production, not when a visitor clicks.
 
+Built by [Amir Mushich](https://amirmushich.com/?ref=gh-video-states-website). More of his builds on [amirmushich.com](https://amirmushich.com/?ref=gh-video-states-website) and [X](https://x.com/AmirMushich).
+
 ## Start here
 
 You do not need an API key to use the included footage.
